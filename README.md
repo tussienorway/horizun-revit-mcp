@@ -2,6 +2,8 @@
 
 **Made in Colombia 🇨🇴 by Horizun Group.**
 
+> **ChatGPT Developer Mode + OAuth 2.0 (tussienorway-fork):** Denne forken legger til en innebygd Streamable HTTP + OAuth 2.0 (PKCE + PIN)-bridge (`integrations/chatgpt-bridge/server.mjs`) og 1-klikks Windows 11-launcher (`scripts/chatgpt-quick-tunnel.ps1`) med Cloudflare Quick Tunnel. Se **[Norsk oppsettguide for arkitekter](docs/CHATGPT-NO.md)**.
+
 Horizun Revit MCP connects an AI agent (Claude, Codex, ChatGPT or any MCP
 client) to **Autodesk Revit 2023–2027** running on your Windows computer. You
 describe the work in plain language. The agent reads the model, rehearses each
